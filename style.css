@@ -10,7 +10,7 @@ nav a{color: rgb(17, 27, 82);
 text-decoration: none;
 margin: 10px;}
 .hero{
-    background-image: url('./bremgarten.webp')
+    background-image: url("./bremgarten.webp");
     background-size: cover;
     background-position: center;
     color: white;
