@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Paul Hotel</h1>
+        <p>
+            Relax and visit Bern.
+        </p>
+    </header>
+    <nav>
+        <a href="#home">Home </a>
+        <a href="#rooms"> Our Rooms </a>
+        <a href="#Contact"> Contact us </a>
+    </nav>
+    <section class="hero" id="home">
+        <h2>Your perfect Stay in Bern</h2>
+        <p>Enjoy comfort, luxury and unforgetable memories.</p>
+        <button onclick="showrooms()">Explore our Rooms</button>
+    </section>
+    <section class="container" id="rooms">
+        <h2>Our Rooms</h2>
+        <p>Find the perfect Room for your stay.</p>
+        <div class="Rooms" id="rooms">
+            <div class="room" id="BasicRoom">
+                <img src="joao-emanuel-0ppqZpWTkXE-unsplash.jpg">
+                <div class="text">
+                    <h3>Basic Room</h3>
+                    <p>Cheap but nice and cozy</p>
+                    <h3>50CHF/night</h3>
+                    <button onclick="bookRoom('Basic Room', 50)">Book now</button>
+                </div>
+            </div>
+            <br>
+            <div class="room" id="PremiumRoom">
+                <img src="vojtech-bruzek-Yrxr3bsPdS0-unsplash.jpg">
+                <div class="text">
+                    <h3>Premium Room</h3>
+                    <p>Big and beautiful view</p>
+                    <h3>120CHF/night</h3>
+                    <button onclick="bookRoom('Premium Room', 120)">Book now</button>
+                </div>
+            
+            </div>
+            <br>
+            <div class="room" id="DeluxeSuite">
+                <img src="Screenshot 2026-11-06 at 16.11.59.png">
+                <div class="text">
+                    <h3>Deluxe Suite</h3>
+                    <p>Large and luxury for an unforgetable Stay</p>
+                    <h3>300CHF/night</h3>
+                    <button onclick="bookRoom('Deluxe Suite', 300)">Book now</button>
+                </div>
+            </div>
+            <br>
+        </div>
+        <p id="message"></p>
+    </section>
+    <section class="container" id="Contact">
+        <h2>Contact us</h2>
+        <p>Tel. : +41 79 765 43 21</p>
+        <p>Email: contact@paulhotel.ch</p>
+        <p>Adress: Kalchackerhof 16, 3047 Bremgarten BE, Switzerland</p>
+    </section>
+    <footer>
+        <p>®Paul Hotel | Made and designed by Paul</p>
+    </footer>
+    <script>
+        function showrooms (){
+            document.getElementById("rooms").scrollIntoView({
+                behavior:"smooth"
+            });
+        }
+        function bookRoom (roomname, price){
+            document.getElementById("message").innerHTML =
+               "Thank you for selecting " + roomname + ". This will cost you " + price + " CHF per night. Enjoy your stay!";
+            
+        }
+    </script>
+
+</body>
+</html>
